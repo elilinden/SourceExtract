@@ -1,30 +1,46 @@
 # SourceExtract
-**The ultimate web media extractor and browser for iOS.**
 
-Welcome to the official support and marketing page for **SourceExtract**, available soon on the App Store.
+Official website, support, privacy, and terms pages for **SourceExtract**, an iOS browser and media scanning utility.
 
-## About the App
-SourceExtract is a beautifully designed iOS browser that goes beyond standard web surfing. Built natively with SwiftUI, it features a specialized extraction engine that allows you to effortlessly discover, collect, and save images and videos from any web page.
+SourceExtract helps users save direct media files they have the right to use. It does not unlock, bypass, or remove protections from paid, private, or streaming services.
 
-Whether you are collecting references for a design project, archiving assets, or just browsing, SourceExtract's powerful deep-scan technology ensures you never miss a hidden file. 
+## Site Pages
 
-## Key Features
-* **Deep Media Collection:** Powered by a custom JavaScript extraction engine, the app scans `<img>` tags, `<video>` tags, CSS backgrounds, shadow DOMs, and performance resources to uncover media that standard browsers miss.
-* **Smart Deduplication:** Automatically filters out duplicate URLs, presenting you with a clean, organized gallery of unique assets.
-* **Modern Browsing Experience:** Navigate the web through a seamless, glass-morphic interface complete with a multi-tab manager, bookmarks, and local history.
-* **Batch Downloading:** Queue and manage downloads directly to your device's photo library or files with a dedicated download manager.
+- Home: `https://elilinden.github.io/SourceExtract/`
+- Support: `https://elilinden.github.io/SourceExtract/support.html`
+- Privacy Policy: `https://elilinden.github.io/SourceExtract/privacy.html`
+- Terms & Conditions / EULA: `https://elilinden.github.io/SourceExtract/terms.html`
 
-## Support & Feedback
-If you are experiencing issues, have a feature request, or need assistance, please let us know! App stability and user experience are our top priorities.
+## App Store Metadata Links
 
-* **Report a Bug:** Please use the [GitHub Issues](https://github.com/yourusername/SourceExtract/issues) tab to report any bugs or crashes.
-* **Feature Requests:** Have an idea to make the collector even better? Open an issue and tag it as an enhancement.
-* **Direct Support:** Reach out directly via email at [Your Email Address].
+Use these URLs in App Store Connect:
 
-## Privacy Policy
-*Note for App Store Connect: You must link to a valid Privacy Policy. You can host your privacy policy as a separate `PRIVACY.md` file in this repository and link it here.*
+- Marketing URL: `https://elilinden.github.io/SourceExtract/`
+- Support URL: `https://elilinden.github.io/SourceExtract/support.html`
+- Privacy Policy URL: `https://elilinden.github.io/SourceExtract/privacy.html`
+- License Agreement / EULA URL: `https://elilinden.github.io/SourceExtract/terms.html`
 
-[Read the SourceExtract Privacy Policy](./PRIVACY.md)
+Suggested short metadata language:
+
+> SourceExtract helps you save direct media files you have the right to use. It does not unlock, bypass, or remove protections from paid, private, or streaming services.
+
+> Not every page can be scanned. Some sites block scanning, require login, use protected streams, or do not expose downloadable files.
+
+## In-App Settings Links
+
+The iOS app Settings screen should link to:
+
+- Privacy Policy: `https://elilinden.github.io/SourceExtract/privacy.html`
+- Terms & Conditions / EULA: `https://elilinden.github.io/SourceExtract/terms.html`
+
+This repository contains the public website only. Add those Settings links in the iOS app project where the Settings screen is implemented.
+
+## Support
+
+Contact: `elilinden@gmail.com`
+
+App Store purchases, refunds, taxes, and payment information are handled by Apple.
 
 ---
-*© 2026 Eli Linden. All Rights Reserved.*
+
+Copyright 2026 SourceExtract. All Rights Reserved.

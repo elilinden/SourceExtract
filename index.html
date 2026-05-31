@@ -3,130 +3,195 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SourceExtract - Web Media Extractor</title>
+    <title>SourceExtract - iOS Media File Saver</title>
+    <meta name="description" content="SourceExtract is an iOS browser and media scanning utility that helps users save direct media files they have the right to use.">
+    <meta name="keywords" content="SourceExtract, iOS media saver, iPhone media browser, media scanner, download manager, save direct media files">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://elilinden.github.io/SourceExtract/">
+    <meta property="og:title" content="SourceExtract - iOS Media File Saver">
+    <meta property="og:description" content="Browse, scan, preview, and save direct media files you have the right to use from your iPhone or iPad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elilinden.github.io/SourceExtract/">
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SourceExtract",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "iOS",
+        "description": "SourceExtract is an iOS browser and media scanning utility that helps users save direct media files they have the right to use.",
+        "offers": {
+            "@type": "Offer",
+            "price": "0.99",
+            "priceCurrency": "USD"
+        },
+        "url": "https://elilinden.github.io/SourceExtract/",
+        "publisher": {
+            "@type": "Person",
+            "name": "Eli Linden"
+        }
+    }
+    </script>
 </head>
 <body>
 
-    <header>
-        <h2>SourceExtract</h2>
-        <nav class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="support.html">Support</a>
-            <a href="privacy.html">Privacy</a>
-        </nav>
-    </header>
+<header>
+    <a class="site-title" href="index.html">SourceExtract</a>
+    <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+    </nav>
+</header>
 
-    <!-- HERO -->
+<main>
     <section class="hero">
-        <h1>Find every image.<br>Capture every video.</h1>
-
-        <p>
-            SourceExtract is a powerful iOS browser that scans deeper than any tool —
-            uncovering hidden media across webpages in seconds.
-        </p>
-
-        <a href="#" class="cta">Download on the App Store</a>
-    </section>
-
-    <!-- CORE FEATURES -->
-    <section class="features">
-
-        <div class="card">
-            <h3>Deep Scanning Engine</h3>
+        <div class="hero-copy">
+            <p class="eyebrow">iOS media browser</p>
+            <h1>Save direct media files you have the right to use.</h1>
             <p>
-                Go beyond surface-level content. SourceExtract extracts media hidden in
-                CSS backgrounds, shadow DOM elements, and dynamically loaded assets.
+                SourceExtract combines a focused iOS browser, page scanner, preview grid, and download manager so you can find exposed media resources, review them, and save the files you are allowed to keep.
             </p>
+            <div class="hero-actions">
+                <a href="support.html" class="cta">App support</a>
+                <a href="privacy.html" class="secondary-link">Privacy details</a>
+            </div>
         </div>
 
-        <div class="card">
-            <h3>Four Discovery Methods</h3>
-            <p>
-                Combines DOM parsing, video detection, CSS scanning, and network monitoring
-                to ensure no image or video goes unnoticed.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Download Everything</h3>
-            <p>
-                Select one or hundreds of files and download them instantly with a fast,
-                concurrent download manager built for performance.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Smart Deduplication</h3>
-            <p>
-                Automatically filters duplicate media so you only see unique, high-quality
-                results without clutter.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Preview & Organize</h3>
-            <p>
-                View media in a clean grid, sort by size or order, and preview items
-                before downloading with smooth navigation.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Private by Design</h3>
-            <p>
-                No accounts. No tracking. Everything stays on your device. Your browsing
-                and downloads are never sent to external servers.
-            </p>
-        </div>
-
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section class="features" style="padding-top: 2rem;">
-        <div class="card">
-            <h3>1. Open Any Website</h3>
-            <p>
-                Browse normally using the built-in SourceExtract browser.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>2. Tap the Extract Button</h3>
-            <p>
-                Instantly scan the page using multiple detection methods.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>3. Preview & Download</h3>
-            <p>
-                Select the media you want and download everything in one tap.
-            </p>
+        <div class="product-preview" role="img" aria-label="SourceExtract app preview">
+            <div class="preview-toolbar">
+                <span class="preview-url">example.com/media-gallery</span>
+                <span class="preview-button">Scan</span>
+            </div>
+            <div class="preview-grid" aria-hidden="true">
+                <div class="preview-tile"></div>
+                <div class="preview-tile"></div>
+                <div class="preview-tile"></div>
+                <div class="preview-tile"></div>
+                <div class="preview-tile"></div>
+                <div class="preview-tile"></div>
+            </div>
+            <div class="preview-summary">
+                <div class="preview-stat">
+                    <strong>42</strong>
+                    <span>items found</span>
+                </div>
+                <div class="preview-stat">
+                    <strong>3</strong>
+                    <span>scan sources</span>
+                </div>
+                <div class="preview-stat">
+                    <strong>0</strong>
+                    <span>server uploads</span>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- CTA SECTION -->
-    <section class="hero" style="padding-top: 3rem;">
-        <h1 style="font-size: 2.5rem;">Built for speed. Designed for simplicity.</h1>
-        <p>
-            The fastest way to extract images and videos from any webpage on iPhone or iPad.
-        </p>
-        <a href="#" class="cta">Get SourceExtract</a>
+    <section class="section-band">
+        <div class="section-inner">
+            <div class="section-heading">
+                <h2>Built for careful collecting, not bypassing protections.</h2>
+                <p>
+                    The app is meant for direct media files you own, created, licensed, or otherwise have permission to save.
+                </p>
+            </div>
+
+            <div class="features">
+                <div class="card">
+                    <h3>Focused page scanning</h3>
+                    <p>
+                        SourceExtract looks for media resources exposed by the current page, including common image and video elements, CSS media references, and loaded page resources.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Preview before saving</h3>
+                    <p>
+                        Review discovered media in a clean grid before choosing what to download, export, or ignore.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Local-first storage</h3>
+                    <p>
+                        Browsing history, scan history, saved files, thumbnails, folders, cookies, and preferences stay on your iPhone or iPad unless you choose to share them.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Organized downloads</h3>
+                    <p>
+                        Save media to Photos or Files, keep related items together, and manage the files through the normal iOS tools you already use.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>No hidden recurring fees</h3>
+                    <p>
+                        SourceExtract is currently a one-time $0.99 App Store purchase. Apple handles payment processing, refunds, taxes, and payment information.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Clear legal boundaries</h3>
+                    <p>
+                        SourceExtract does not unlock, bypass, or remove protections from paid, private, or streaming services.
+                    </p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>&copy; 2026 SourceExtract. All Rights Reserved.</p>
-        <p style="margin-top: 10px;">
-            <a href="support.html" style="color: var(--text-secondary); text-decoration: none;">
-                Support
-            </a> |
-            <a href="privacy.html" style="color: var(--text-secondary); text-decoration: none;">
-                Privacy Policy
-            </a>
-        </p>
-    </footer>
+    <section class="section-band">
+        <div class="section-inner">
+            <div class="section-heading">
+                <h2>How SourceExtract works</h2>
+                <p>
+                    The workflow stays simple: browse to a page, scan for exposed media resources, then save only the files you are allowed to use.
+                </p>
+            </div>
+
+            <div class="steps">
+                <div class="card">
+                    <span class="step-number">1</span>
+                    <h3>Open a page</h3>
+                    <p>Use the in-app browser to visit a page you are allowed to access.</p>
+                </div>
+                <div class="card">
+                    <span class="step-number">2</span>
+                    <h3>Run a scan</h3>
+                    <p>SourceExtract checks the current page for direct media resources already exposed by the site.</p>
+                </div>
+                <div class="card">
+                    <span class="step-number">3</span>
+                    <h3>Save with care</h3>
+                    <p>Preview the results and save files only when you own them or have permission to use them.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-band">
+        <div class="section-inner">
+            <div class="notice">
+                <strong>Important:</strong> SourceExtract does not guarantee that every page can be scanned. Some sites block scanning, require login, use protected streams, limit downloads, or do not expose direct downloadable files.
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 SourceExtract. All Rights Reserved.</p>
+    <p>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; EULA</a>
+    </p>
+</footer>
 
 </body>
 </html>

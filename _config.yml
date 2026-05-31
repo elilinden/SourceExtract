@@ -1,1 +1,5 @@
+title: SourceExtract
+description: iOS browser and media scanning utility for saving direct media files you have the right to use.
+url: https://elilinden.github.io
+baseurl: /SourceExtract
 theme: jekyll-theme-minimal
