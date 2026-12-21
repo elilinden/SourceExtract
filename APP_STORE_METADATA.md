@@ -1,27 +1,23 @@
-# SourceExtract App Store Metadata
+# App information
 
-Use this file as the source of truth for App Store Connect website and legal links.
+[Website version](https://elilinden.github.io/SourceExtract/APP_STORE_METADATA.html)
 
-## Required URLs
+SourceExtract by Eli Linden is an image and media browser for iPhone and iPad. Find, preview and save direct files that you have permission to keep.
 
-- Marketing URL: `https://elilinden.github.io/SourceExtract/`
-- Support URL: `https://elilinden.github.io/SourceExtract/support.html`
-- Privacy Policy URL: `https://elilinden.github.io/SourceExtract/privacy.html`
-- Terms & Conditions / EULA URL: `https://elilinden.github.io/SourceExtract/terms.html`
+Some sites block scanning, require a login or don’t expose downloadable files. SourceExtract doesn’t bypass protections or unlock paid, private or streaming services.
 
-## Rights-Safe Description Copy
+SourceExtract is a one-time purchase. The App Store shows the current price for your region. Apple handles payments, refunds and taxes.
 
-SourceExtract helps you save direct media files you have the right to use. It does not unlock, bypass, or remove protections from paid, private, or streaming services.
+## Official links
 
-Not every page can be scanned. Some sites block scanning, require login, use protected streams, or do not expose downloadable files.
+- [SourceExtract on the App Store](https://apps.apple.com/us/app/sourceextract/id6760598451)
+- [SourceExtract website](https://elilinden.github.io/SourceExtract/)
+- [Support](https://elilinden.github.io/SourceExtract/support.html)
+- [Privacy Policy](https://elilinden.github.io/SourceExtract/privacy.html)
+- [Terms & EULA](https://elilinden.github.io/SourceExtract/terms.html)
 
-## Purchase Copy
+## Privacy references
 
-SourceExtract is currently a one-time $0.99 App Store purchase. There are no hidden recurring fees, subscriptions, or in-app purchases unless a future version clearly adds them through Apple's App Store purchase flow. Apple handles payment processing, refunds, taxes, and payment information.
+Read the [Privacy Policy](https://elilinden.github.io/SourceExtract/privacy.html) for details about the app and website. The App Store listing includes Apple’s app privacy section.
 
-## App Privacy Alignment Checklist
-
-- Match the Privacy Policy to App Store Privacy Nutrition Labels.
-- Match the Privacy Policy to any `PrivacyInfo.xcprivacy` manifest in the iOS app project.
-- If analytics, Firebase, Google services, third-party crash analytics, subscriptions, or in-app purchases are added later, update this metadata and the Privacy Policy before release.
-- Keep the in-app Settings screen linked to both the Privacy Policy and Terms & Conditions / EULA.
+[Eli Linden](https://github.com/elilinden) maintains [SourceExtract on GitHub](https://github.com/elilinden/SourceExtract). The previous site theme was by [orderedlist](https://github.com/orderedlist).

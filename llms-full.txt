@@ -1,0 +1,773 @@
+# SourceExtract website and guides
+
+[Home](https://elilinden.github.io/SourceExtract/) · [App Store](https://apps.apple.com/us/app/sourceextract/id6760598451)
+
+## SourceExtract — Save images from the web.
+
+[Website version](https://elilinden.github.io/SourceExtract/)
+
+SourceExtract by Eli Linden is an image and media browser for iPhone and iPad. Turn a webpage into a gallery. Preview and save multiple images you own or have permission to keep.
+
+[SourceExtract on the App Store](https://apps.apple.com/us/app/sourceextract/id6760598451)
+
+### How it works
+
+1. **Open a page.** Visit a website in SourceExtract’s browser. Choose a page with images you’re allowed to save.
+2. **Scan and preview.** Tap the sparkle button to look for media the page makes available. Open any result for a closer look.
+3. **Select and save.** Choose one image or several. Start the download, then check each file in the queue before saving or sharing.
+
+The [interactive illustration](https://elilinden.github.io/SourceExtract/#demo) uses six sample photographs and does not download files.
+
+### Inside SourceExtract
+
+#### Compare before saving
+
+Switch between a grid and a list, filter by image or video, and sort by size or page order. Compare pixel dimensions when available before you choose.
+
+#### Follow each download
+
+Select several files at once. Check progress in the download queue, retry individual failures, then save supported images to Photos or open the share sheet.
+
+#### Return to a collection
+
+Bookmark a page or return to an earlier scan in your history. On iPad, use the larger screen to compare thumbnails side by side.
+
+### Guides
+
+- [Photographers](https://elilinden.github.io/SourceExtract/guides/recover-portfolio-photos/) — Recover published copies from your portfolio.
+- [Designers](https://elilinden.github.io/SourceExtract/guides/design-reference-images/) — Build a reference board with clear permissions.
+- [Website owners](https://elilinden.github.io/SourceExtract/guides/website-image-audit/) — Check the images a page serves to visitors.
+- [Creators](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/) — Keep licensed assets with their credits.
+- [Personal collections](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/) — Save a set of photos you have permission to keep.
+
+[Browse all guides](https://elilinden.github.io/SourceExtract/guides/)
+
+### Frequently asked questions
+
+#### Can I save multiple images from a website on iPhone?
+
+Yes, when the site makes the files available and you have permission. Open the page in SourceExtract, scan it, filter to images and select the ones you need. [See the step-by-step guide](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/).
+
+#### What does SourceExtract cost?
+
+SourceExtract is a one-time purchase. The App Store shows the current price for your region. Apple handles payments, taxes and refunds.
+
+#### Which devices can I use?
+
+SourceExtract runs on iPhone with iOS 26.0 or later and iPad with iPadOS 26.0 or later. [Learn how to save website images on iPad](https://elilinden.github.io/SourceExtract/guides/save-website-images-ipad/).
+
+#### What does a scan look for?
+
+SourceExtract looks for image and video elements, background images in stylesheets and media loaded by the page. Results depend on the site and what it exposes to the browser.
+
+#### Can I save an image at its original resolution?
+
+Only if the page makes that version available and you have permission. A large preview may still be a smaller copy. [Compare available image sizes](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/).
+
+#### Why can’t I save an image I can see?
+
+A site may display an image without offering a direct file. Access rules, expired links or unsupported formats can also prevent a download. SourceExtract can’t remove protections. [Troubleshoot a missing image](https://elilinden.github.io/SourceExtract/guides/why-images-wont-download/).
+
+#### Where do my downloads go?
+
+Check the download queue first. You can save supported images to Photos or use the share sheet, including Save to Files when available. Reopen the file in the destination to check it. [Organize saved images](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/).
+
+#### What am I allowed to save?
+
+Choose files you own or have permission to save. Follow the site’s rules and check any license before sharing or reusing a file. SourceExtract doesn’t bypass access controls or unlock protected streams. [Read the terms](https://elilinden.github.io/SourceExtract/terms.html).
+
+[Support](https://elilinden.github.io/SourceExtract/support.html) | [Privacy Policy](https://elilinden.github.io/SourceExtract/privacy.html) | [Terms and EULA](https://elilinden.github.io/SourceExtract/terms.html)
+
+---
+
+## Help with SourceExtract.
+
+[Website version](https://elilinden.github.io/SourceExtract/support.html)
+
+Find a missing image, check a download or get in touch with the developer.
+
+### Contact Eli Linden
+
+Describe what happened and which step you reached. Include your device, iOS or iPadOS version and app version if known.
+
+[elilinden@gmail.com](mailto:elilinden@gmail.com)
+
+Leave out passwords, private links and payment details.
+
+### Troubleshooting
+
+#### Why didn’t the scan find anything?
+
+Check that you opened the page with the images and that the page finished loading. Some sites require a login, block scanning, use protected streams or offer no direct file. SourceExtract can’t remove those protections. [Check what might be happening](https://elilinden.github.io/SourceExtract/guides/why-images-wont-download/).
+
+#### Why did a download fail?
+
+A connection problem, expired link, unsupported format, authentication requirement or site restriction can stop a download. For a file you’re allowed to save, check your connection and retry it from the queue. A failed scan or download doesn’t add a charge.
+
+#### Where can I find a saved image?
+
+Look at the queue status first. If you chose Save to Photos, open Photos. If you used Save to Files in the share sheet, open the folder you chose. Check that the file reopens before relying on the copy. [See how to organize your files](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/).
+
+#### What if Photos won’t accept a file?
+
+Check that the download finished and that the file format works in Photos. Review the Photos access you’ve granted to SourceExtract in Settings. If a file still won’t open, include its format and any error message when you contact support.
+
+#### Can I use any media I find?
+
+No. Only download, export, share or reuse material you own or have permission to use for that purpose. [Read about your responsibilities](https://elilinden.github.io/SourceExtract/terms.html#responsibility).
+
+#### Who handles purchases and refunds?
+
+SourceExtract is a one-time purchase. The App Store shows the current price for your region. Apple handles purchases, taxes, refunds and payment details. See [Apple’s refund instructions](https://support.apple.com/en-us/118223).
+
+#### Where can I review my privacy choices?
+
+The [privacy choices section](https://elilinden.github.io/SourceExtract/privacy.html#choices) covers your options. See the full [Privacy Policy](https://elilinden.github.io/SourceExtract/privacy.html) and [Terms & EULA](https://elilinden.github.io/SourceExtract/terms.html) for what applies when you use the app.
+
+### Step-by-step guides
+
+- [Save multiple images on iPhone](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/)
+- [Save website images on iPad](https://elilinden.github.io/SourceExtract/guides/save-website-images-ipad/)
+- [Check an image’s resolution](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/)
+
+---
+
+## Privacy Policy
+
+[Website version](https://elilinden.github.io/SourceExtract/privacy.html)
+
+Effective May 31, 2026
+
+SourceExtract is designed so your browsing, scan results, downloads, and preferences stay on your device unless you choose to contact support or use Apple/App Store services.
+
+### Who operates SourceExtract
+
+SourceExtract is operated by Eli Linden. You can contact us at [elilinden@gmail.com](mailto:elilinden@gmail.com).
+
+This Privacy Policy applies to the SourceExtract iOS app, the SourceExtract website, support communications, and the SourceExtract App Store listing. It does not apply to third-party websites you visit inside the app.
+
+### Data we handle
+
+SourceExtract may handle the following information as part of normal app use:
+
+- Typed or pasted URLs and pages opened in the in-app browser.
+- Scan history, scan results, bookmarks, folders, thumbnails, and saved file metadata.
+- Downloaded media and exported files that you choose to save.
+- App settings, browsing preferences, cookies, cache, and WKWebView web data.
+- Crash logs or diagnostic reports shared through Apple if you have enabled that setting.
+- Support emails and attachments you choose to send.
+- Basic website hosting logs for visits to this website and support pages.
+- App Store purchase status or receipt information if Apple provides it for purchase validation or app entitlement checks.
+
+SourceExtract does not currently use third-party analytics, advertising SDKs, cross-app tracking SDKs, Firebase, Google Analytics, or third-party crash analytics.
+
+### What stays on your device
+
+Browsing history, scan results, bookmarks, saved files, downloaded media, thumbnails, folders, cookies, local storage, web cache, app settings, and preferences are stored locally on your iPhone or iPad through Apple system storage and WKWebView.
+
+SourceExtract does not run a proxy server for your browsing, does not upload your scan results to a SourceExtract server, and does not create a SourceExtract account for syncing your activity.
+
+### What may leave your device
+
+The following information may leave your device depending on how you use the app and website:
+
+- Support emails, screenshots, files, or logs you voluntarily send to us.
+- Crash and diagnostic logs shared by Apple if you opted into Apple analytics in iOS settings.
+- Website hosting logs created when you visit the SourceExtract website or support pages.
+- App Store purchase records, receipt data, or purchase validation handled by Apple.
+- Normal network requests made directly to third-party websites you choose to visit in the browser.
+
+### Browser privacy
+
+SourceExtract uses Apple's WKWebView to display websites. Pages visited inside the app may set cookies, local storage, trackers, cache entries, and other web data in the same general way they can in other iOS browsers.
+
+Third-party websites have their own privacy policies, terms, cookies, trackers, login systems, and content rules. SourceExtract does not control those websites and is not responsible for their privacy practices.
+
+### Photos and Files access
+
+SourceExtract uses Photos or Files access only when you choose to save, download, export, or share a file. The app does not scan your existing photo library or files to build profiles, send advertising data, or identify private content.
+
+You can manage Photos permission in iOS Settings. Files that you export or save are managed by you through iOS, Photos, Files, iCloud, or any destination you choose.
+
+### Payments
+
+SourceExtract is a one-time purchase. The App Store shows the current price for your region. Apple handles payment processing, refunds, taxes, purchase records, family sharing eligibility, and payment information.
+
+We do not receive or store your payment card number, banking details, Apple ID password, or other payment credentials.
+
+### Third parties
+
+SourceExtract may involve the following third parties:
+
+- Apple, the App Store, App Store Connect, StoreKit, and Apple crash reporting if enabled by your iOS settings.
+- Apple Photos, Files, and iCloud where you choose to save, export, back up, or sync files.
+- Email providers used when you contact support.
+- GitHub Pages or another hosting/CDN provider used to serve this website and support pages.
+- Third-party websites you choose to visit in the in-app browser.
+
+We do not sell personal information or use it for cross-app tracking.
+
+### Retention
+
+Local app data remains on your device until you delete it, clear browsing data, clear scan history, delete downloads, remove exported files, or uninstall SourceExtract.
+
+Support emails and voluntarily provided logs are retained for up to 24 months unless a longer period is needed to resolve a support request, comply with legal obligations, prevent abuse, or protect our rights. Website hosting logs are retained according to the hosting provider's policies.
+
+### Your choices
+
+You can control SourceExtract data by using the app and iOS settings:
+
+- Clear scan history and browsing history in the app.
+- Clear cookies, cache, and WKWebView web data where the app provides that option.
+- Delete downloads, folders, thumbnails, saved media, and exported files.
+- Revoke Photos permission in iOS Settings.
+- Uninstall SourceExtract to remove app-local data from the device.
+- Contact us for privacy questions or requests at [elilinden@gmail.com](mailto:elilinden@gmail.com).
+
+### Privacy rights
+
+Depending on where you live, including California, the EU, the UK, and other regions, you may have rights to request access, correction, deletion, portability, restriction, objection, or information about how personal data is handled.
+
+Because SourceExtract does not maintain user accounts or a user data server, many requests can be completed directly on your device. If you contact us, we will respond as required by applicable law.
+
+### Security
+
+We use reasonable safeguards appropriate for a small iOS app and static website. However, no app, browser, website, network, or storage system can be guaranteed to be completely secure.
+
+### Children
+
+SourceExtract is not directed to children under 13 and we do not knowingly collect personal information from children. If you believe a child has provided personal information to us, contact us and we will take appropriate steps.
+
+### Changes to this policy
+
+We may update this Privacy Policy from time to time. We will update the effective date on this page, and for material changes we may also provide notice through the App Store listing, release notes, website, or in-app notice.
+
+The disclosures in this policy should match SourceExtract's App Store Privacy Nutrition Labels and any PrivacyInfo.xcprivacy manifest submitted with the app.
+
+### Contact
+
+Privacy questions can be sent to:
+
+Eli Linden SourceExtract [elilinden@gmail.com](mailto:elilinden@gmail.com)
+
+---
+
+## Terms & Conditions / EULA
+
+[Website version](https://elilinden.github.io/SourceExtract/terms.html)
+
+Effective May 31, 2026
+
+SourceExtract helps you save direct media files you have the right to use. It does not unlock, bypass, or remove protections from paid, private, or streaming services.
+
+### Acceptance of terms and eligibility
+
+These Terms & Conditions / EULA ("Terms") govern your use of SourceExtract. By downloading, purchasing, installing, or using SourceExtract, you agree to these Terms.
+
+You may use SourceExtract only if you can form a binding agreement under applicable law and are allowed to use the App Store in your region. If you use SourceExtract on behalf of another person or organization, you are responsible for making sure you have authority to do so.
+
+### App license
+
+Subject to these Terms and Apple's App Store rules, SourceExtract grants you a limited, personal, non-exclusive, non-transferable, revocable license to install and use the app on Apple devices that you own or control.
+
+You may not copy, modify, reverse engineer, sell, rent, sublicense, distribute, or commercially exploit SourceExtract except where allowed by applicable law or Apple's terms.
+
+### What SourceExtract does
+
+SourceExtract helps users save direct media files they have the right to use. It provides an in-app browser and scanning tools that may identify downloadable images, videos, and related media resources exposed by webpages.
+
+Not every page can be scanned. Some sites block scanning, require login, use protected streams, or do not expose downloadable files.
+
+### Your responsibility for rights and permissions
+
+You are responsible for making sure you own, license, or otherwise have permission to save, download, export, share, or use any content you access with SourceExtract.
+
+SourceExtract does not grant you rights to third-party content. The fact that a file is visible, discoverable, downloadable, cached, or technically accessible does not mean you have permission to copy or use it.
+
+### Unsupported and prohibited use
+
+You may not use SourceExtract to:
+
+- Infringe copyrights, trademarks, privacy rights, publicity rights, or other rights.
+- Share illegal files or participate in illegal file sharing.
+- Bypass DRM, encryption, paywalls, access controls, subscription controls, login restrictions, rate limits, or technical protections.
+- Scrape private content, non-public pages, account-only content, or content you are not authorized to access.
+- Abuse websites, overload services, evade blocks, automate harmful activity, or violate third-party website terms.
+- Use downloaded content in a way that is illegal, harmful, deceptive, or rights-restricted.
+
+### Third-party media warning
+
+Protected, private, paid, streaming, subscription, account-restricted, DRM-protected, or rights-restricted services may not work with SourceExtract and may not be supported.
+
+SourceExtract is not designed to unlock, decrypt, bypass, remove, or defeat protections from paid, private, or streaming services.
+
+### No guarantee of extraction
+
+SourceExtract may not find files on every website. Scans and downloads can fail because of site blocking, file protection, authentication, cross-origin limits, network errors, streaming formats, unsupported file types, temporary outages, or changes made by third-party websites.
+
+A failed scan or failed download does not create any extra charge.
+
+### Purchase terms, charges, and refunds
+
+SourceExtract is a one-time purchase. The App Store shows the current price for your region. There are no hidden recurring fees, subscriptions, or in-app purchases unless a future version clearly adds them through Apple's App Store purchase flow.
+
+Apple handles App Store purchases, payment processing, refunds, taxes, family sharing eligibility, and payment information. Refund requests must be made through Apple according to Apple's policies.
+
+### Third-party websites and content
+
+SourceExtract is a browser and scanning tool. We do not own, control, endorse, review, or take responsibility for third-party websites, media files, content, links, trackers, cookies, terms, privacy practices, or availability.
+
+Your use of third-party websites is governed by those websites' own terms and policies.
+
+### User files and ownership
+
+You keep whatever ownership rights you already have in files you download, save, export, or create. SourceExtract does not claim ownership of your files or any downloaded content.
+
+You are responsible for your use, storage, sharing, backup, deletion, and export of files.
+
+### Storage and data loss
+
+You are responsible for managing your device storage, iCloud settings, backups, deleted files, exported files, and any destination where you save media.
+
+Deleting the app, clearing browsing data, clearing history, deleting downloads, changing iOS settings, or running out of device storage may remove data or make files unavailable.
+
+### App changes
+
+We may add, remove, limit, rename, or change features, supported file types, scan behavior, download behavior, browser behavior, pricing, availability, or support options over time.
+
+Third-party websites can also change in ways that affect whether SourceExtract can scan or save files from them.
+
+### Termination
+
+We may restrict support or access to any SourceExtract-operated service if we believe there is abuse, illegal use, security risk, fraud, or violation of these Terms. Your rights under these Terms end automatically if you violate them.
+
+### Disclaimers
+
+SourceExtract is provided "as is" and "as available" without warranties of any kind to the fullest extent permitted by law. We do not warrant that SourceExtract will always work, find every file, support every website, avoid all errors, remain uninterrupted, or meet your expectations.
+
+Some jurisdictions do not allow certain warranty exclusions, so parts of this section may not apply to you.
+
+### Limitation of liability
+
+To the fullest extent permitted by law, SourceExtract and its operator will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost profits, lost data, lost files, business interruption, device issues, website changes, failed scans, failed downloads, or third-party claims.
+
+To the fullest extent permitted by law, our total liability for claims related to SourceExtract will not exceed the amount you paid for the app.
+
+### Indemnity
+
+To the extent permitted by law, you agree to defend, indemnify, and hold harmless SourceExtract and its operator from claims, losses, liabilities, damages, costs, and expenses arising from your use of the app, your files, your downloaded content, your violation of these Terms, or your violation of third-party rights or laws.
+
+### Governing law and dispute process
+
+These Terms are governed by the laws of the State of Illinois, United States, without regard to conflict-of-law rules, except where your local consumer protection laws require otherwise.
+
+Before filing a formal claim, you agree to contact us at [elilinden@gmail.com](mailto:elilinden@gmail.com) and give us a reasonable opportunity to resolve the issue informally.
+
+These Terms are a practical template for App Store publication and should be reviewed by a qualified lawyer before launch or enforcement.
+
+### Apple App Store terms
+
+Apps distributed through the App Store are licensed, not sold. Unless SourceExtract provides a separate custom EULA accepted through Apple, your use of the app is also subject to Apple's Standard End User License Agreement and the App Store terms that apply to your Apple account.
+
+Apple is not responsible for SourceExtract support, warranty claims, product claims, intellectual property claims, or legal compliance except as required by Apple's own terms and applicable law.
+
+### Contact
+
+Questions about these Terms can be sent to:
+
+Eli Linden SourceExtract [elilinden@gmail.com](mailto:elilinden@gmail.com)
+
+---
+
+## Image guides.
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/)
+
+How to find, save and organize website images on iPhone and iPad.
+
+- [How to save multiple images from a website on iPhone](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/) — Learn how to preview a webpage’s images on iPhone, choose several in SourceExtract, check the download queue and confirm each saved file.
+
+- [How to find the highest-resolution image a page offers](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/) — Compare pixel dimensions, aspect ratios and crops to find the best available image. Learn when to ask for the original file instead.
+
+- [How to save website images on iPad](https://elilinden.github.io/SourceExtract/guides/save-website-images-ipad/) — Compare webpage images on iPad, keep a destination folder in view and verify a set of permitted images for a presentation or project.
+
+- [Why some website images won’t download](https://elilinden.github.io/SourceExtract/guides/why-images-wont-download/) — Identify where an image went missing, from page loading and scan results to the download queue, Photos permissions and file compatibility.
+
+- [How to recover photos from your own portfolio](https://elilinden.github.io/SourceExtract/guides/recover-portfolio-photos/) — Recover available web copies of your own published photographs on iPhone, document their sizes and keep them separate from original camera files.
+
+- [How to organize downloaded images on iPhone](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/) — Decide when to use Photos or Files, create a project folder or album and keep source information with images saved on iPhone.
+
+- [How to collect design references on iPhone](https://elilinden.github.io/SourceExtract/guides/design-reference-images/) — Build a small, useful reference board from permitted images on iPhone. Record attribution, save proof of permission and note the visual idea behind each choice.
+
+- [How to check the images your website serves](https://elilinden.github.io/SourceExtract/guides/website-image-audit/) — Audit your own website on phone and tablet. Compare image crops, spot repeated assets and verify the file the browser actually chose.
+
+### Photo credits
+
+Photography for the examples and guides is used under the [Unsplash License](https://unsplash.com/license).
+
+- Alpine lake by [Finge Holden](https://unsplash.com/photos/a-lake-surrounded-by-mountains-and-trees-NwJ-bJk4VRE)
+- Green valley by [Karsten Winegeart](https://unsplash.com/photos/wooden-huts-in-dolomites-meadow-kqwRj8HLTes)
+- Globe flowers by [the iop](https://unsplash.com/photos/yellow-flowers-in-a-mountain-meadow-under-clear-sky-0chzzoQx2SA)
+- Wooden boats by [Shai Pal](https://unsplash.com/photos/a-couple-of-boats-floating-on-top-of-a-lake-_DWU4FibLF0)
+- Sunset peaks by [Marek Piwnicki](https://unsplash.com/photos/jagged-mountain-peaks-bathed-in-warm-sunset-light-2Vi_g7n_OCM)
+- Hillside cabin by [Yousef Salhamoud](https://unsplash.com/photos/wooden-cabin-in-a-lush-green-meadow-before-a-mountain-j0M14wYc1_A)
+- Mountain flowers by [Tomáš Hirsch](https://unsplash.com/photos/a-field-of-yellow-flowers-with-a-mountain-in-the-background-L0wK_wjKggw)
+- Ridge walk by [Lukas S](https://unsplash.com/photos/winding-path-through-mountain-meadow-jz47bR_RGxA)
+- White daisies by [Virginia Marinova](https://unsplash.com/photos/a-field-of-white-daisies-with-yellow-centers-JDlLaFMVxBA)
+- Lakeside jetty by [Salmen Bejaoui](https://unsplash.com/photos/rowboats-on-turquoise-lago-di-braies-qWlTy3CaWKk)
+
+---
+
+## How to save multiple images from a website on iPhone
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+To save several pictures from one page, scan it once, preview the results and select the pictures together. Check the download queue before you look for them in Photos.
+
+![Wooden boats on a still lake below cloud-wrapped peaks](https://elilinden.github.io/SourceExtract/assets/art/boats-1280.webp)
+
+A gallery might show the same lake as a small cover image and a larger photograph. Compare the boats and the edges of the frame. Photo by [Shai Pal](https://unsplash.com/photos/a-couple-of-boats-floating-on-top-of-a-lake-_DWU4FibLF0).
+
+### Start with a page you can use
+
+A good first test is a project page from your own portfolio. Suppose it has three photographs you want on your phone, plus a logo, a profile picture and thumbnails for other projects. Write down a detail from each of the three photos. That gives you a short list to check against the results.
+
+If the owner provides a download album or an export for your project, use it. It may include better copies and the original filenames. For images on a regular webpage, check that the site allows you to save them.
+
+### Choose your images in SourceExtract
+
+1. **Open the project page.** Copy its address into SourceExtract’s browser. Make sure you’re on the project itself, rather than an index of many projects.
+2. **Load the gallery.** Scroll through it normally. If a photo only appears when you open a slide, open that slide before scanning.
+3. **Tap the sparkle button.** Choose the Images filter. Page order can help you recognize a sequence. Try the list if you want to compare dimensions where available.
+4. **Open a preview.** Look for your identifying details, check the crop and select a single version of the shot. Repeat for the other two.
+5. **Check the count.** If you expected three and see four selected, look for a thumbnail or a duplicate before starting the download.
+
+**Practice with the sample gallery**
+
+[Open the six-photo demo](https://elilinden.github.io/SourceExtract/#demo). Scan the sample page, open the lake photo and select it. Pick a second landscape, then choose Review. You can edit the set or start over without downloading anything.
+
+### Confirm the files arrived
+
+Start the download and check each item in the queue. For completed images, choose Save to Photos or a suitable destination in the share sheet. Open that destination and check the three images at a larger size. A queue entry alone doesn’t tell you whether a copy reached Photos.
+
+If only one image failed, keep the successful files and [check the failed item](https://elilinden.github.io/SourceExtract/guides/why-images-wont-download/) before retrying. There’s no need to download the entire set again.
+
+### Related guides
+
+- [How to find the highest-resolution image a page offers](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/)
+- [How to organize downloaded images on iPhone](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/)
+
+---
+
+## How to find the highest-resolution image a page offers
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+Check pixel dimensions and framing together. A webpage may offer several sizes of one photograph, and its largest copy can still be smaller than the original.
+
+![Rose light on the craggy tops of the Dolomites](https://elilinden.github.io/SourceExtract/assets/art/dusk-1500.webp)
+
+Use a distinct landmark when comparing crops. Here, a square thumbnail could cut off the peaks on either side. Photo by [Marek Piwnicki](https://unsplash.com/photos/jagged-mountain-peaks-bathed-in-warm-sunset-light-2Vi_g7n_OCM).
+
+### Look for the publisher’s download first
+
+An online portfolio can show a tiny thumbnail, a wide header crop and a separate full-frame image. A publisher’s “Original” or “Download” option is a better starting point than guessing from how large the image looks on screen. Check the permission for the version you need.
+
+If you own the page, look in your photo library or media library first. Some sites compress every public copy, even the one that opens full screen.
+
+### Compare width and height
+
+Open the largest view the site provides through its normal controls. In SourceExtract, scan that page, filter to images and try the largest-first sort. Open likely matches and compare their pixel dimensions when shown. Missing or zero dimensions are inconclusive. Check the file itself before deciding.
+
+**One photo, three possible exports**
+
+- 600 × 400 pixels covers 240,000 pixels.
+- 1200 × 800 keeps the same proportions and has four times as many pixels.
+- 1200 × 1200 is square. Check the crop before choosing it.
+
+A larger file in megabytes may simply use a different format or less compression. Zooming a preview can help you spot blur, but it can’t reveal detail missing from the source.
+
+### Check the result against its destination
+
+Imagine you need a landscape image for a 1000-pixel-wide page header. The 1200 × 800 version has enough width without enlargement. For a tall poster, that same file may lose most of its width when cropped. Try the intended crop before deciding which copy to keep.
+
+After saving an authorized copy, reopen it and check its dimensions in the file or photo information. If you need the camera original, a transparent source file or a print master, request that file from its owner. A scan cannot reconstruct it.
+
+### Related guides
+
+- [How to recover photos from your own portfolio](https://elilinden.github.io/SourceExtract/guides/recover-portfolio-photos/)
+- [How to check the images your website serves](https://elilinden.github.io/SourceExtract/guides/website-image-audit/)
+
+---
+
+## How to save website images on iPad
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/save-website-images-ipad/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+Set up a destination in Files or Photos before you start. Then use the iPad screen to compare the page, the gallery and the files you actually saved.
+
+![A wooden jetty beside rowboats on a clear blue mountain lake](https://elilinden.github.io/SourceExtract/assets/art/shore-1440.webp)
+
+For a presentation cover, check how much space remains around the jetty when you crop the photo to a wide slide. Photo by [Salmen Bejaoui](https://unsplash.com/photos/rowboats-on-turquoise-lago-di-braies-qWlTy3CaWKk).
+
+### Prepare a folder or album
+
+For a presentation, create a project folder in Files. Give it a name you’ll recognize from the app where you’re making the slides. A Photos album works well instead if your project uses the photo picker. Choose one destination for the first pass so you can check it easily.
+
+For example, a short travel talk might need a wide cover, a vertical detail and a panorama. Keep a list of those three roles with the source links and permissions. A fourth attractive picture can wait.
+
+### Use the screen to compare
+
+On iPadOS 26 or later, you can turn on Windowed Apps in Settings under Multitasking & Gestures. If your setup allows, put SourceExtract and Files side by side. Drag a window corner to adjust the space. Full screen works too, especially when comparing detailed shots.
+
+Apple’s [iPad multitasking guide](https://support.apple.com/en-us/125309) shows how to arrange the windows. You can also switch between apps and leave Files open to the destination folder.
+
+### Scan, preview and check the crop
+
+1. Open a permitted page in SourceExtract and let the gallery load. Tap the sparkle button and choose Images.
+2. Use the grid to find candidates, then preview the wide cover. Look at the edges and decide whether your slide title will cover the subject.
+3. Select the images that fit the three roles. Start the download and check each result in the queue.
+
+**A quick slide test**
+
+For a 16∶9 slide, a 1600 × 900 image fills the frame exactly at that size. A 1600 × 1200 photo needs 300 pixels trimmed from its height to fill the same slide at full width. Keep the full photo if you might move the crop later.
+
+### Verify from the other app
+
+For a completed image, choose the share sheet and Save to Files if available, then select your project folder. For Photos, use Save to Photos and add the result to your album. Some formats or destinations may be unavailable.
+
+Open one file from Files or Photos, then try inserting it into a slide. This catches a format or access problem before you spend time on the rest of the set.
+
+### Related guides
+
+- [How to save multiple images from a website on iPhone](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/)
+- [How to organize downloaded images on iPhone](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/)
+
+---
+
+## Why some website images won’t download
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/why-images-wont-download/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+First find the last place you saw the picture. A missing result, a failed download and a file missing from Photos call for different checks.
+
+![Small yellow flowers in front of a mountain partly hidden by clouds](https://elilinden.github.io/SourceExtract/assets/art/flowers-1320.webp)
+
+A visible background photo can be part of a design without a separate file offered for download. Photo by [Tomáš Hirsch](https://unsplash.com/photos/a-field-of-yellow-flowers-with-a-mountain-in-the-background-L0wK_wjKggw).
+
+### The photo isn’t in the results
+
+Check the page itself first. Is the picture in a carousel that hasn’t loaded yet? Is it on a separate product detail page? Open the photo using the site’s normal controls and wait until it appears. If you’re allowed to save it, scan that view and check whether a filter is hiding the result.
+
+Some pages draw graphics in a canvas, embed an interactive viewer or display protected media. Seeing an image on screen doesn’t mean there is a separate image file you can save. If the site restricts copying or requires special access, use the owner’s approved export or ask for a copy.
+
+### The result appears but the download fails
+
+- **One file fails.** Its address may have expired. Return to the permitted source page, refresh it and select the file again if it is still offered.
+- **Every file fails.** Check your connection and available device storage. Try one small image from your own page to see whether the problem is limited to a particular website.
+- **The site requires a sign-in or subscription.** Use its official download options. Access to a page alone doesn’t establish permission to save the files.
+
+SourceExtract’s queue lets you retry a failed item individually. Repeated attempts won’t fix a site restriction or an unsupported file.
+
+### The queue finished but the image is missing
+
+Finishing the transfer and adding a photo to your library are separate steps. Check whether you chose Save to Photos or used the share sheet. For Photos, review access in Settings. For Files, check the location and folder you chose. Some files cannot be imported into Photos.
+
+**One useful test**
+
+If two JPEGs open in Photos but a third file does not, compare its format and queue status with the other two. If available, open an authorized copy in Files using an app that supports the format. Changing the filename extension won’t convert it.
+
+Still stuck? [Tell support](https://elilinden.github.io/SourceExtract/support.html#contact) the device and software versions, the step where it stopped, the file format and any error message. Leave out private URLs, account details and the file itself.
+
+### Related guides
+
+- [How to save multiple images from a website on iPhone](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/)
+- [How to find the highest-resolution image a page offers](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/)
+
+---
+
+## How to recover photos from your own portfolio
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/recover-portfolio-photos/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+Start with a backup or your website’s media library. If those copies are gone, a published project page may still hold a usable export of your photograph.
+
+![Long shadows across a green meadow and wooden cabins beneath the mountains](https://elilinden.github.io/SourceExtract/assets/art/hills-1440.webp)
+
+A wide portfolio banner may crop the peaks or the foreground. Compare the edges against a print or a contact sheet if you have one. Photo by [Karsten Winegeart](https://unsplash.com/photos/wooden-huts-in-dolomites-meadow-kqwRj8HLTes).
+
+### Check the highest-quality sources first
+
+Start with camera cards, your photo library, backups and any delivery folder you shared with a client. If you have access to the site editor, check its media library and official export tools. The file you uploaded might still be there even if the public gallery shows only a compressed version.
+
+Work on one project at a time. List the shots from a contact sheet, filenames in an old email or captions on your site. Set aside anything by a collaborator until you’ve checked the relevant permissions.
+
+### Collect available web copies on iPhone
+
+1. Open the public project in SourceExtract. If your site has a separate page for each photograph, open one of those detail pages first.
+2. Scan and preview the available images. Compare framing, dimensions and visible detail. A banner crop can be wider but less useful than the full composition.
+3. Select only the shots you need. Check the queue after downloading and open each saved copy from its destination. Make a separate folder or album for web copies so they stay distinct from camera originals.
+
+**A recovery record**
+
+**Alpine series · Frame 07**
+
+- Source page — Summer portfolio, image 7 of 12
+- Saved copy — 1440 × 1080, JPEG, no watermark visible
+- Difference — sky cropped above the ridge
+- Still needed — uncropped camera file and editing history
+
+### Record gaps before replacing anything
+
+Compare your list against the copies you can actually open. For each missing shot, note whether you found only a thumbnail, a different crop or no file. That list gives a host, client or archive manager something concrete to search for.
+
+A web copy can lose metadata, detail and editing information. Preserve it under a separate name, keep another copy in your backup and avoid overwriting any higher-quality file you later recover. For printing, check the actual pixel dimensions against the lab’s requirements.
+
+### Related guides
+
+- [How to find the highest-resolution image a page offers](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/)
+- [How to check the images your website serves](https://elilinden.github.io/SourceExtract/guides/website-image-audit/)
+
+---
+
+## How to organize downloaded images on iPhone
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+Use Photos to browse a collection visually. Choose Files when filenames, credits, licenses or project folders matter. Check where the first image lands before saving the rest.
+
+![A narrow path along a ridge lined with purple wildflowers](https://elilinden.github.io/SourceExtract/assets/art/path-1380.webp)
+
+A name such as “ridge-trail-wide” can make this frame easier to locate than a long string of digits. Photo by [Lukas S](https://unsplash.com/photos/winding-path-through-mountain-meadow-jz47bR_RGxA).
+
+### Use an album for a visual collection
+
+For a set of permitted reference photos, create an album in Photos named for the project. Open Photos, find Albums under Collections and use the add control to create one. Pick a name you’ll recognize after the project ends, such as “Alpine trail signs · Summer”.
+
+After saving a supported image from SourceExtract to Photos, open it in Photos and add it to the album. Keep one album per project or client. A photo can belong to several albums. Removing it from an album and deleting it from the library are different actions.
+
+See Apple’s [guide to photo albums](https://support.apple.com/guide/iphone/create-and-work-with-photo-albums-iphc0fc668ab/ios) for the controls on your version of iOS.
+
+### Keep source notes alongside deliverables
+
+In Files, choose Browse and open the location where you want the project. Use the More menu to create a folder if that location permits it. When a completed download offers Save to Files in the share sheet, choose this folder. Check the destination before approving each save.
+
+**A simple folder layout**
+
+- **Sources** — keep the downloaded copies unchanged.
+- **Permissions** — keep the license, source address, author credit and date for each file.
+- **Exports** — put resized or edited versions here if the license permits edits.
+
+Use a shared name for related files, such as “ridge-trail-03.jpg” and “ridge-trail-03-license.pdf”. Keep the original file extension. Apple explains how to [rename and move items in Files](https://support.apple.com/guide/iphone/organize-files-and-folders-iphab82e0798/ios).
+
+### Run a retrieval test
+
+Close the source page. Find the project by name in Files or Photos and open one image. Can you identify who created it, where it came from and whether it can go into the next presentation? If a teammate needs it, confirm they have access to the approved destination and permission to use the image.
+
+Keep a separate backup of important material. A bookmark or an old scan can help you return to a page, but the original link may stop working.
+
+### Related guides
+
+- [How to collect design references on iPhone](https://elilinden.github.io/SourceExtract/guides/design-reference-images/)
+- [How to save multiple images from a website on iPhone](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/)
+
+---
+
+## How to collect design references on iPhone
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/design-reference-images/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+Write down the design question before collecting images. Save a small number of examples you have permission to keep and attach a source note to each one.
+
+![Yellow globe flowers below a rocky peak and a deep blue sky](https://elilinden.github.io/SourceExtract/assets/art/blooms-960.webp)
+
+The yellow blooms repeat against the blue sky. A designer could use that relationship to test an accent color without copying the photograph. Photo by [the iop](https://unsplash.com/photos/yellow-flowers-in-a-mountain-meadow-under-clear-sky-0chzzoQx2SA).
+
+### Give the board a specific job
+
+“Mountain photography” could fill a folder with hundreds of pictures. “How can a bright accent guide the eye through a quiet landscape?” is a question you can test with three. Look for examples with a strong foreground, an open background and a clear point of contrast.
+
+Before you save a file, read the creator’s terms for your intended use. If permission is unclear, bookmark the source and write a description of the idea. Ask the creator before copying the image.
+
+### Pair the reference with its source
+
+If a creator offers an approved download, use it. For a page where saving is permitted, open it in SourceExtract, scan it and preview the candidates. Choose the frame with the detail you actually need. A small reference board is easier to review when every image answers a question.
+
+**A note to keep with each image**
+
+- Project and working filename
+- Creator, page address and date you checked it
+- License link or written permission and any required credit
+- Allowed uses, limits on sharing and whether edits are permitted
+- What you noticed and what you want to test
+
+Save the note and the evidence of permission next to the image in Files. If you use a Photos album for browsing, give the album and the project folder matching names. Keep the link to the page where the credit appears, even if the image itself has a separate address.
+
+### Turn observations into decisions
+
+For the flower photograph above, a useful observation might be “small yellow shapes pull the eye down from a wide blue sky.” Try one bright action in your own layout, then compare it with a version that uses several accents. The board has done its job when you know which direction reads more clearly.
+
+Before a board leaves your device, check what the recipient may see or reuse. Permission for personal reference may differ from permission for a client presentation or a public campaign. If the scope is uncertain, share your own notes and links instead.
+
+### Related guides
+
+- [How to organize downloaded images on iPhone](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/)
+- [How to find the highest-resolution image a page offers](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/)
+
+---
+
+## How to check the images your website serves
+
+[Website version](https://elilinden.github.io/SourceExtract/guides/website-image-audit/)
+
+SourceExtract by Eli Linden · December 21, 2026
+
+Start with a short list of expected images. Compare it with what you can see on each device, then use the scan results to investigate differences.
+
+![A lone wooden cabin on a sunlit green slope](https://elilinden.github.io/SourceExtract/assets/art/cabin-1080.webp)
+
+Use a small subject as a crop test. If the cabin disappears on a narrow screen, the mobile composition may need adjustment. Photo by [Yousef Salhamoud](https://unsplash.com/photos/wooden-cabin-in-a-lush-green-meadow-before-a-mountain-j0M14wYc1_A).
+
+### List the images the page needs
+
+Pick a page you manage and write down its main image, thumbnail strip, logo and any important backgrounds. Mark the subject that should survive a narrow crop. On a cabin rental page, for example, the building may matter more than the mountain behind it.
+
+Load the published page on a phone and a tablet, or compare narrow and wide browser windows. Scroll to the bottom and open the gallery normally. Record missing images and awkward crops before scanning. A file can exist and still be hard for visitors to see.
+
+### Compare the inventory with a scan
+
+In SourceExtract, open the page, tap the sparkle button and choose Images. Compare the grid with your list. Use the list view for filenames and available dimensions. A repeated scene might be a deliberate mobile crop or a smaller thumbnail. Preview it before classifying it as a duplicate.
+
+**One entry in an audit**
+
+- Expected — the cabin and the ridge appear in the opening photograph.
+- Phone — the ridge is visible but the cabin is cut off.
+- Tablet — both are visible. The scan includes a wide image and a portrait image.
+- Next check — identify which file the phone displays and review how the layout crops it.
+
+### Verify the browser’s choice
+
+A scan can find multiple candidates, including background images and different responsive sizes. It doesn’t tell you exactly how much data a browser transferred. For that, use the browser’s Network panel on your own page, reload at each test width and check the image requests and transferred sizes.
+
+For an HTML image, its `currentSrc` property identifies the chosen source. Check the element’s sizing rules and crop position too. MDN explains [how responsive image selection works](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images).
+
+Fix one problem at a time. Recheck the same page, widths and subject after each edit. Keep a before-and-after pair so you can spot a mobile fix that inadvertently clipped the desktop view.
+
+### Related guides
+
+- [How to find the highest-resolution image a page offers](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/)
+- [Why some website images won’t download](https://elilinden.github.io/SourceExtract/guides/why-images-wont-download/)

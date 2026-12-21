@@ -1,0 +1,1 @@
+/* Compatibility URL for cached metadata pages. Leave native pinch zoom unrestricted. */

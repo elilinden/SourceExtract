@@ -1,0 +1,32 @@
+# SourceExtract
+
+> SourceExtract by Eli Linden is an image and media browser for iPhone (iOS 26.0 or later) and iPad (iPadOS 26.0 or later). Open a permitted webpage, scan for available media, preview and select results, then check the download queue before saving supported files.
+
+SourceExtract is a one-time purchase. The App Store shows the current price for your region. [App Store listing](https://apps.apple.com/us/app/sourceextract/id6760598451).
+
+Save only files you own or have permission to keep. The page must expose a usable file. A scan cannot guarantee that an image, its original resolution or a particular export is available. SourceExtract does not bypass access controls.
+
+## Product
+
+- [SourceExtract features, workflow and FAQ](https://elilinden.github.io/SourceExtract/index.md)
+- [Guide index](https://elilinden.github.io/SourceExtract/guides/index.md)
+- [Support and troubleshooting](https://elilinden.github.io/SourceExtract/support.md)
+- [Privacy Policy](https://elilinden.github.io/SourceExtract/privacy.md)
+- [Terms and EULA](https://elilinden.github.io/SourceExtract/terms.md)
+
+## How-to guides
+
+- [How to save multiple images from a website on iPhone](https://elilinden.github.io/SourceExtract/guides/save-multiple-images-iphone/index.md)
+- [How to find the highest-resolution image a page offers](https://elilinden.github.io/SourceExtract/guides/find-full-resolution-images/index.md)
+- [How to save website images on iPad](https://elilinden.github.io/SourceExtract/guides/save-website-images-ipad/index.md)
+- [Why some website images won’t download](https://elilinden.github.io/SourceExtract/guides/why-images-wont-download/index.md)
+- [How to recover photos from your own portfolio](https://elilinden.github.io/SourceExtract/guides/recover-portfolio-photos/index.md)
+- [How to organize downloaded images on iPhone](https://elilinden.github.io/SourceExtract/guides/organize-downloaded-images/index.md)
+- [How to collect design references on iPhone](https://elilinden.github.io/SourceExtract/guides/design-reference-images/index.md)
+- [How to check the images your website serves](https://elilinden.github.io/SourceExtract/guides/website-image-audit/index.md)
+
+## Optional
+
+- [Website](https://elilinden.github.io/SourceExtract/)
+- [Complete text](https://elilinden.github.io/SourceExtract/llms-full.txt)
+- [Sitemap](https://elilinden.github.io/SourceExtract/sitemap.xml)
