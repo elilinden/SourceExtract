@@ -61,7 +61,7 @@ main>*,.footer-inner>*,.faq>*,.article-hero>*,.demo-layout>*,.hero-actions>*,.us
 .short-screen .mast{position:relative}
 .top{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:24px;min-height:78px;padding-block:12px}
 .header-actions,.nav{display:flex;align-items:center}
-.menu-toggle,.menu-shade,.feature-short{display:none}
+.menu-toggle,.menu-jump,.menu-shade,.feature-short{display:none}
 .mast:has(.nav.open)+.menu-shade{display:block;position:fixed;inset:var(--bar) 0 0;background:#10152861;z-index:9}
 .nav{gap:clamp(22px,2.6vw,42px);flex-wrap:wrap}
 .nav a,.foot a:not(.brand),.crumbs a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--body);font-size:.94rem;font-weight:560;letter-spacing:-.014em}
@@ -631,6 +631,15 @@ summary::-webkit-details-marker{display:none}
  .guide-card .tag{font-size:.82rem}
 }
 
+
+/* Reserve space while the deferred script loads. The fallback goes to the full navigation in the footer. */
+@media (scripting:enabled){
+  @container mast (max-width:56.875rem){
+    .mast:not(.ready) .nav{display:none}
+    .mast:not(.ready) .menu-jump{display:grid;place-items:center;width:44px;height:44px;color:var(--ink)}
+  }
+  .guide-search[hidden]{display:block!important;visibility:hidden}
+}
 
 /* Reflow at increased text sizes. Keep the brand and download link reachable. */
 @container mast (max-width:56.875rem){

@@ -247,11 +247,14 @@
     });
     el('.picks').replaceChildren(...pics);
     el('.review h3').textContent = selected.size === 1 ? '1 photo selected' : selected.size + ' photos selected';
+    el('.demo-live').textContent = '';
     showStage('review');
     focusInside(el('.review h3'));
   });
   el('.edit').addEventListener('click', () => {
-    showStage('gallery'); focusInside(filter);
+    showStage('gallery');
+    updateGallery();
+    focusInside(filter);
   });
   reset.addEventListener('click', () => {
     selected.clear();
